@@ -58,3 +58,24 @@ const listItems = document.querySelectorAll('.bot-lest li');
       if (link) link.classList.add('active-2');
     });
   });
+
+document.querySelector('.home-lin').addEventListener('click', () => {
+    document.querySelector('.home-content').style.display = 'block';
+    document.querySelector('.home-content-2').style.display = 'block';
+    document.querySelector('.menu-content').style.display = 'none';
+    document.getElementById('home').style.cssText =`
+    background-image: url(home/home.png);
+    height: 100vh;
+    `;
+});
+document.querySelector('.menu-lin').addEventListener('click', () => {
+    document.querySelector('.home-content').style.display = 'none';
+
+    document.getElementById('home').style.cssText =`
+
+    background-image: url(menu/Back-1.png);
+    height:70vh;    
+    `;
+    document.querySelector('.home-content-2').style.display = 'none';
+    document.querySelector('.menu-content').style.display = 'block';
+});
